@@ -1,0 +1,17 @@
+# Build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+selfcheck_result.txt
+browsertest_result.txt
+
+# Bundled second program, not distributed
+companion.exe
+
+# Runtime state, contains the Neokyo login session
+browser_profile/
+logs/
+pipperbot_settings.json
+pipperbot_state.json
